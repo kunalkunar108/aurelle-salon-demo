@@ -1,24 +1,32 @@
 # AURELLE — Salon & Beauty Studio
 
-A premium, responsive, single-page salon website concept for Demo 1: **Website only**.
+A responsive multi-page salon website template built with Next.js App Router.
 
 ## Stack
-- Semantic HTML
+- Next.js 15 (App Router)
+- React 19
 - CSS
-- Vanilla JavaScript
-- Google Fonts and Unsplash imagery
+- Node.js 20.9+
 
-## Run locally
-Open `index.html` in a browser.
+## Pages
+- `/` — Home
+- `/about` — Our Story
+- `/services` — Services
+- `/gallery` — The Studio
+- `/contact` — Contact
 
-## Demo content notice
-AURELLE is a fictional concept brand. Address, email and social links are placeholders and must be replaced before presenting this as a live salon business website. Service prices are intentionally omitted pending a real salon's menu.
+## Run in GitHub Codespaces
+```bash
+npm install
+npm run dev
+```
+Open port 3000 when Codespaces prompts you.
 
-## Sections
-- Hero and brand introduction
-- About the studio
-- Service categories
-- Brand statement
-- Studio imagery
-- Testimonial concept
-- Contact information
+## Production build
+```bash
+npm run build
+npm start
+```
+
+## Client setup
+AURELLE is a fictional template brand. Replace placeholder contact details, story copy, service list and sample photography with verified client information and licensed/owned images before launch. No booking, database or admin features are included.
