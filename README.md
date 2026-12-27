@@ -1,24 +1,51 @@
-# AURELLE — Salon & Beauty Studio
+# Salon Website Concepts — CURAKART
 
-A premium, responsive, single-page salon website concept for Demo 1: **Website only**.
+A static, multi-concept salon website demo containing three independent fictional salon brands.
 
 ## Stack
-- Semantic HTML
-- CSS
+
+- Semantic HTML5
+- CSS3
 - Vanilla JavaScript
-- Google Fonts and Unsplash imagery
+- Browser LocalStorage for future mock booking/admin interactions
+- Cloudflare Pages for static hosting
+
+No Node.js runtime, backend API, database, or authentication is required.
+
+## Project structure
+
+```
+.
+├── index.html
+├── brands/
+│   ├── maison-elise/
+│   ├── noir-studio/
+│   └── blush-bloom/
+├── shared/
+│   ├── css/
+│   ├── js/
+│   └── assets/
+└── legacy-aurelle/
+```
+
+Each brand will have its own customer-facing website, mock booking journey, and admin demonstration. Shared styles and scripts may be reused, but each brand's identity, content, and sample data remain independent.
 
 ## Run locally
-Open `index.html` in a browser.
 
-## Demo content notice
-AURELLE is a fictional concept brand. Address, email and social links are placeholders and must be replaced before presenting this as a live salon business website. Service prices are intentionally omitted pending a real salon's menu.
+Open the root `index.html` in a browser, or serve the repository root with any static file server. No build step is needed.
 
-## Sections
-- Hero and brand introduction
-- About the studio
-- Service categories
-- Brand statement
-- Studio imagery
-- Testimonial concept
-- Contact information
+## Demo limitations
+
+All brands and business details are fictional. Booking and admin workflows are demonstrations only. LocalStorage data is isolated to the current browser and device; it does not synchronize between customers or administrators. Admin pages will not be protected by authentication. Do not use this demo to manage real customer data or appointments.
+
+Replace all sample content, images, contact details, service descriptions, prices, and business information before any real-world launch.
+
+## Current progress
+
+- [x] Static concept selector
+- [x] Three independent brand entry pages
+- [ ] Complete customer-facing websites
+- [ ] Mock booking flow and confirmation
+- [ ] Admin dashboards and management screens
+- [ ] Responsive and functional QA
+- [ ] Cloudflare Pages deployment
