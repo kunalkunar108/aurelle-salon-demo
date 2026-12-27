@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f8f6f1">
+<meta name="description" content="Book a salon experience at Maison Élise. Fictional interactive booking demo by CURAKART.">
+<title>Book an Appointment | Maison Élise</title>
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/booking.css">
+<script src="js/booking.js" defer></script>
+</head>
+<body class="booking-page">
+<div class="announcement">A little time for yourself. You deserve it. <span>— MAISON ÉLISE</span></div>
+<header class="header booking-header"><a class="logo" href="index.html">MAISON ÉLISE<small>THE ART OF PERSONAL BEAUTY</small></a><a class="back-link" href="index.html">← Back to the studio</a></header>
+<main class="booking-shell">
+<div class="booking-intro"><div class="section-kicker">YOUR TIME, YOUR RITUAL</div><h1>Make a little<br><em>time for you.</em></h1><p>Choose your experience and we’ll take care of the details.</p></div>
+<div class="booking-layout">
+<form id="booking-form" class="booking-card" novalidate>
+<div class="step-heading"><span>01 — YOUR EXPERIENCE</span><span class="step-number">01 / 03</span></div>
+<label class="field-label" for="service">Choose a service</label>
+<select id="service" name="service" required><option value="">Select a service</option><option value="Signature haircut" data-duration="60" data-price="1200">Signature haircut · 60 min · ₹1,200</option><option value="Hair colour consultation" data-duration="90" data-price="1800">Hair colour consultation · 90 min · ₹1,800</option><option value="Restorative facial" data-duration="60" data-price="1500">Restorative facial · 60 min · ₹1,500</option><option value="Manicure ritual" data-duration="45" data-price="700">Manicure ritual · 45 min · ₹700</option><option value="Bridal beauty consultation" data-duration="45" data-price="0">Bridal beauty consultation · 45 min · Complimentary</option></select>
+<label class="field-label" for="stylist">Preferred artist</label>
+<select id="stylist" name="stylist" required><option value="">Choose an artist</option><option>Any available artist</option><option>Elena Martin</option><option>Amara Singh</option><option>Sofia Mehta</option></select>
+<div class="field-grid"><div><label class="field-label" for="date">Preferred date</label><input id="date" name="date" type="date" required></div><div><label class="field-label" for="time">Preferred time</label><select id="time" name="time" required><option value="">Select a time</option><option>10:00 AM</option><option>11:00 AM</option><option>12:00 PM</option><option>01:00 PM</option><option>02:00 PM</option><option>03:00 PM</option><option>04:00 PM</option><option>05:00 PM</option><option>06:00 PM</option><option>07:00 PM</option></select></div></div>
+<div class="form-divider"></div>
+<div class="step-heading"><span>02 — YOUR DETAILS</span><span class="step-number">02 / 03</span></div>
+<label class="field-label" for="name">Your name</label><input id="name" name="name" autocomplete="name" placeholder="Full name" maxlength="80" required>
+<div class="field-grid"><div><label class="field-label" for="phone">Phone number</label><input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10-digit mobile" pattern="[6-9][0-9]{9}" maxlength="10" required></div><div><label class="field-label" for="email">Email <span>(optional)</span></label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com"></div></div>
+<label class="field-label" for="notes">Anything we should know? <span>(optional)</span></label><textarea id="notes" name="notes" rows="3" maxlength="400" placeholder="A preference, request or question..."></textarea>
+<label class="consent"><input type="checkbox" id="demo-consent" required><span>I understand this is a demo. No real appointment will be created and my details stay in this browser only.</span></label>
+<p class="form-error" id="form-error" role="alert" aria-live="polite"></p>
+<button class="button button-dark submit-booking" type="submit">Review & confirm <span>↗</span></button>
+<p class="fine-print">No payment is collected. Sample services, prices and time slots are illustrative only.</p>
+</form>
+<aside class="booking-aside"><div class="aside-top"><span class="section-kicker">THE MAISON ÉLISE EXPERIENCE</span><div class="aside-symbol">✳</div></div><h2>A moment<br><em>just for you.</em></h2><p>We believe the best appointments begin with a little intention. Tell us what you’re looking for, and let’s make it personal.</p><div class="summary-box"><span>YOUR SELECTION</span><strong id="summary-service">Choose a service</strong><div><span id="summary-duration">Duration will appear here</span><span id="summary-price">—</span></div><hr><small>All details are sample demo content. This page does not check real salon availability.</small></div><div class="aside-hours"><span>STUDIO HOURS</span><p>Tuesday — Sunday<br>10:00 AM — 8:00 PM</p></div></aside>
+</div>
+</main>
+<footer class="footer"><a class="logo" href="index.html">MAISON ÉLISE<small>THE ART OF PERSONAL BEAUTY</small></a><span>© <span data-year>2026</span> MAISON ÉLISE · DEMO CONCEPT</span><a href="index.html">Back to studio ↑</a></footer>
+<div class="demo-banner">Interactive booking prototype by CURAKART. Do not enter real or sensitive personal information.</div>
+</body></html>
