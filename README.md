@@ -47,5 +47,5 @@ Replace all sample content, images, contact details, service descriptions, price
 - [x] Complete customer-facing websites
 - [x] Mock booking flow and confirmation
 - [x] Admin dashboards and management screens
-- [ ] Responsive and functional QA (pending browser walkthrough)
-- [ ] Cloudflare Pages deployment (project created; first build pending)
+- [x] JavaScript syntax checks; browser walkthrough still pending
+- [x] Cloudflare Pages production deployment
